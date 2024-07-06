@@ -47,4 +47,12 @@ https://citillara.fr/elite/titan?ttd=on&speed-color=FFFF00&font=eurostile
 It works also for the subpages like: 
 
 
-https://citillara.fr/elite/titan/indra?ttd=on&speed-color=FFFF00
+https://citillara.fr/elite/titan/indra??ttd=on&speed-color=FFFF00&font=eurostile
+
+
+This example sets the speed indicator color to yellow, changes the font to Eurostile, and displays the estimated time until the Titan's heart dies.
+
+## Feedback
+
+Feel free to provide feedback or report issues by contacting me through Discord (@citillara) on one of the Elite Dangerous discord (Displayed as CMDR Rydianna on AXI's discord)
+
