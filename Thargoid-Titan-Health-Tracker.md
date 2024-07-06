@@ -1,5 +1,3 @@
-# Thargoid Titan Health Tracker
-
 Welcome to the Thargoid Titan Health Tracker! This tool helps you monitor the health and status of a Titan in real-time with customizable visual and functional settings.
 
 Home page of the tracker : https://citillara.fr/elite/titan/
